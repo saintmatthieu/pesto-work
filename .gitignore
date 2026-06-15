@@ -1,0 +1,14 @@
+# Python envs (huge)
+venv/
+venv1/
+__pycache__/
+*.pyc
+
+# External clones (re-cloneable)
+pesto/
+pesto-full/
+
+# Large external datasets (re-downloadable)
+mir1k/
+*.zip
+*.tgz
