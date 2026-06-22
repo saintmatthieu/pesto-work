@@ -1,14 +1,42 @@
-# Python envs (huge)
+# --- Python ---
 venv/
 venv1/
 __pycache__/
 *.pyc
 
-# External clones (re-cloneable)
+# --- Claude Code (local machine config) ---
+.claude/
+
+# --- External clones (re-cloneable) ---
 pesto/
 pesto-full/
 
-# Large external datasets (re-downloadable)
+# --- Large external datasets (re-downloadable) ---
 mir1k/
 *.zip
 *.tgz
+
+# --- Raw source recordings: kept local only (large & irreplaceable, backed up
+#     outside git). The derived clips in train_clips/ ARE tracked (via LFS). ---
+recordings_inbox/
+
+# --- Regenerable artifacts ---
+cache/
+finetune_out/
+*.log
+
+# --- Android / Gradle build artifacts & tooling (downloaded or rebuildable) ---
+gradle-8.7/
+**/build/
+**/.gradle/
+local.properties
+
+# --- Prebuilt / compiled binaries & libs (from Maven AAR or rebuildable) ---
+*.so
+*.aar
+android-bench/ort/
+android-bench/pkg/
+android-bench/pestobench
+
+# --- ONNX model copies (regenerate via export_models.sh / export_onnx) ---
+*.onnx
