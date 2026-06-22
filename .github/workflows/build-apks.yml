@@ -1,0 +1,53 @@
+name: Build APKs
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  build-test-app:
+    name: PESTO Test app
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - name: Build debug APK
+        working-directory: pesto-android-app
+        run: ./gradlew :app:assembleDebug
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pesto-test-app
+          path: pesto-android-app/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+
+  build-recorder-app:
+    name: PESTO Recorder app
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - name: Build debug APK
+        working-directory: pesto-recorder
+        run: ./gradlew :app:assembleDebug
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pesto-recorder-app
+          path: pesto-recorder/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error

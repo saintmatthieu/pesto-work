@@ -37,4 +37,6 @@ android-bench/pkg/
 android-bench/pestobench
 
 # --- ONNX model copies (regenerate via export_models.sh / export_onnx) ---
+# Exception: the stock checkpoint bundled in the Test app is tracked via LFS.
 *.onnx
+!pesto-android-app/app/src/main/assets/model.onnx

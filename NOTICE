@@ -1,0 +1,11 @@
+This repository includes or distributes software licensed under the
+GNU Lesser General Public License v3.0 (LGPL-3.0).
+
+PESTO (Pitch Estimation with Self-supervised Transposition-equivariant Objective)
+  Original: https://github.com/SonyCSLParis/pesto
+  Fork used here: https://github.com/saintmatthieu/pesto (branch: guitar-finetune)
+  License: LGPL-3.0 — see LGPL-3.0.txt
+
+The pesto-android-app APK bundles the PESTO ONNX model weights (mir-1k_g7
+checkpoint) and links the PESTO inference library. Recipients may obtain the
+complete corresponding LGPL source at the fork URL above.
