@@ -20,7 +20,6 @@ audio/00_Rock1-130-A_solo.wav
 audio/00_Rock1-90-C#_solo.wav
 audio/00_Rock2-142-D_solo.wav
 audio/00_Rock2-85-F_solo.wav
-audio/00_Rock3-117-Bb_solo.wav
 audio/00_Rock3-148-C_solo.wav
 audio/00_SS1-100-C#_solo.wav
 audio/00_SS1-68-E_solo.wav
@@ -36,12 +35,10 @@ audio/01_BN3-119-G_solo.wav
 audio/01_BN3-154-E_solo.wav
 audio/01_Funk1-114-Ab_solo.wav
 audio/01_Funk1-97-C_solo.wav
-audio/01_Funk2-108-Eb_solo.wav
 audio/01_Funk2-119-G_solo.wav
 audio/01_Funk3-112-C#_solo.wav
 audio/01_Funk3-98-A_solo.wav
 audio/01_Jazz1-130-D_solo.wav
-audio/01_Jazz1-200-B_solo.wav
 audio/01_Jazz2-110-Bb_solo.wav
 audio/01_Jazz2-187-F#_solo.wav
 audio/01_Jazz3-137-Eb_solo.wav
@@ -51,7 +48,6 @@ audio/01_Rock1-90-C#_solo.wav
 audio/01_Rock2-142-D_solo.wav
 audio/01_Rock2-85-F_solo.wav
 audio/01_Rock3-117-Bb_solo.wav
-audio/01_Rock3-148-C_solo.wav
 audio/01_SS1-100-C#_solo.wav
 audio/01_SS1-68-E_solo.wav
 audio/01_SS2-107-Ab_solo.wav
@@ -112,7 +108,6 @@ audio/03_Rock2-142-D_solo.wav
 audio/03_Rock2-85-F_solo.wav
 audio/03_Rock3-117-Bb_solo.wav
 audio/03_Rock3-148-C_solo.wav
-audio/03_SS1-100-C#_solo.wav
 audio/03_SS1-68-E_solo.wav
 audio/03_SS2-107-Ab_solo.wav
 audio/03_SS2-88-F_solo.wav
