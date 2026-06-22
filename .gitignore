@@ -7,9 +7,7 @@ __pycache__/
 # --- Claude Code (local machine config) ---
 .claude/
 
-# --- External clones (re-cloneable) ---
-pesto/
-pesto-full/
+# Note: pesto/ and pesto-full/ are git submodules (forks with our edits) — see .gitmodules
 
 # --- Large external datasets (re-downloadable) ---
 mir1k/

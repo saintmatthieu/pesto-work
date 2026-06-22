@@ -1,0 +1,8 @@
+[submodule "pesto"]
+	path = pesto
+	url = git@github.com:saintmatthieu/pesto
+	branch = guitar-finetune
+[submodule "pesto-full"]
+	path = pesto-full
+	url = git@github.com:saintmatthieu/pesto-full
+	branch = guitar-finetune
